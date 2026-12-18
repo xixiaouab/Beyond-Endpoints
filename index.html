@@ -4,16 +4,29 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fff8fa">
-  <title>Beyond Endpoints · Vision Foundation Model Adaptation</title>
-  <meta name="description" content="Bézier Paths for Vision Foundation Model Adaptation. The geometry and cost of moving frozen visual features with shared prompts.">
-  <meta property="og:title" content="Beyond Endpoints">
-  <meta property="og:description" content="Reachable endpoints do not guarantee a reachable shortest path. Bézier paths for vision foundation model adaptation.">
+  <title>Beyond Endpoints · ICLR 2027</title>
+  <meta name="description" content="Bézier Paths for Vision Foundation Model Adaptation. The geometry and cost of moving frozen visual features with shared prompts. Accepted at ICLR 2027.">
+  <meta property="og:title" content="Beyond Endpoints · ICLR 2027">
+  <meta property="og:description" content="Reachable endpoints do not guarantee a reachable shortest path. Bézier paths for vision foundation model adaptation. Accepted at ICLR 2027.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://xixiaouab.github.io/Beyond-Endpoints/">
   <meta property="og:image" content="https://xixiaouab.github.io/Beyond-Endpoints/assets/teaser.png">
+  <meta name="citation_title" content="Beyond Endpoints: Bézier Paths for Vision Foundation Model Adaptation">
+  <meta name="citation_author" content="Zheng, Chenzhi">
+  <meta name="citation_author" content="Xiao, Xi">
+  <meta name="citation_author" content="Liao, Chih-Ting">
+  <meta name="citation_author" content="Lan, Qizhen">
+  <meta name="citation_author" content="Lin, Jingwen">
+  <meta name="citation_author" content="Wang, Tianyang">
+  <meta name="citation_author" content="Xu, Hao">
+  <meta name="citation_author" content="Cao, Xin">
+  <meta name="citation_publication_date" content="2027">
+  <meta name="citation_conference_title" content="International Conference on Learning Representations (ICLR)">
+  <meta name="citation_abstract_html_url" content="https://xixiaouab.github.io/Beyond-Endpoints/">
+  <meta name="citation_pdf_url" content="https://xixiaouab.github.io/Beyond-Endpoints/assets/paper.pdf">
   <link rel="canonical" href="https://xixiaouab.github.io/Beyond-Endpoints/">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="stylesheet" href="style.css?v=20261113-animals">
+  <link rel="stylesheet" href="style.css?v=iclr2027-hero-v1">
   <script src="script.js?v=20261113-animals" defer></script>
 </head>
 <body>
@@ -34,12 +47,13 @@
 
   <main id="top">
     <section class="hero" aria-labelledby="paper-title">
+      <div class="hero-meta"><span class="publication-venue">Accepted at <strong>ICLR 2027</strong></span></div>
       <div class="eyebrow"><span class="tiny-dot"></span> A study of paths, not just destinations</div>
       <h1 id="paper-title">Beyond <em>Endpoints.</em></h1>
       <p class="paper-subtitle">Bézier Paths for<br class="mobile-break"> Vision Foundation Model Adaptation</p>
       <div class="authors" aria-label="Authors">
-        <a href="https://openreview.net/profile?id=~Chenzhi_Zheng2">Chenzhi Zheng<sup>♠,†</sup></a>
-        <a href="https://openreview.net/profile?id=~Xi_Xiao2">Xi Xiao<sup>♣,†,✉&#xfe0e;</sup></a>
+        <a href="https://openreview.net/profile?id=~Chenzhi_Zheng2">Chenzhi Zheng<sup>♠,*</sup></a>
+        <a href="https://openreview.net/profile?id=~Xi_Xiao2">Xi Xiao<sup>♣,*,†</sup></a>
         <a href="https://openreview.net/profile?id=~Chih-Ting_Liao1">Chih-Ting Liao<sup>♥</sup></a>
         <a href="https://openreview.net/profile?id=~Qizhen_Lan1">Qizhen Lan<sup>♣</sup></a>
         <a href="https://openreview.net/profile?id=~Jingwen_Lin1">Jingwen Lin<sup>♠</sup></a>
@@ -51,7 +65,8 @@
         <span><sup>♠</sup> University of Birmingham</span><span><sup>♣</sup> University of Alabama at Birmingham</span>
         <span><sup>♥</sup> University of New South Wales</span><span><sup>♦</sup> Harvard University</span>
       </div>
-      <p class="author-notes">† Equal contribution <span>·</span> ✉&#xfe0e; Corresponding author: <a href="mailto:xxiao@uab.edu">Xi Xiao</a></p>
+      <p class="author-notes">* Equal contribution <span>·</span> † Advising role</p>
+      <p class="author-contact">Contact: <a href="mailto:xxiao@uab.edu">Xi Xiao</a></p>
       <div class="hero-actions">
         <a class="button button-primary" href="assets/paper.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.5h7l3 3v12H5zM12 2.5v4h3M8 10h4M8 13h4"/></svg> Read the paper <span class="button-note">PDF</span></a>
         <a class="button button-secondary" href="https://github.com/xixiaouab/Beyond-Endpoints" target="_blank" rel="noopener"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2a8 8 0 0 0-2.5 15.6v-2.1c-2 .4-2.4-.9-2.4-.9-.3-.8-.8-1-.8-1-.6-.4 0-.4 0-.4.7.1 1 .7 1 .7.6 1 1.7.7 2.2.5.1-.4.3-.7.5-.9-1.7-.2-3.5-.9-3.5-3.9 0-.9.3-1.6.8-2.1-.1-.2-.3-1 .1-2.1 0 0 .7-.2 2.2.8a7.5 7.5 0 0 1 4 0c1.5-1 2.2-.8 2.2-.8.4 1.1.2 1.9.1 2.1.5.5.8 1.2.8 2.1 0 3-1.8 3.7-3.5 3.9.3.3.5.7.5 1.4v2.7A8 8 0 0 0 10 2Z"/></svg> Project on GitHub <span aria-hidden="true">↗</span></a>
@@ -135,14 +150,16 @@
 
     <section class="timing content-container" aria-labelledby="timing-title"><div class="timing-heading"><span class="section-number">05 / A better route, a better clock</span><h2 id="timing-title">Retiming helps.<br><em>Geometry still matters.</em></h2><p>Moving at a constant speed removes timing cost. It cannot straighten a curved route or remove the intrinsic gap.</p></div><figure class="paper-figure"><button class="figure-button" data-zoom="assets/route-timing.png" aria-label="Enlarge route and timing diagnostics"><img src="assets/route-timing.png" width="1800" height="549" alt="Four panels compare speed, cumulative action, retiming, and excess action for token-linear, aggregate-linear, and developed-chord paths." loading="eager"></button><figcaption>Formula evaluations on 24 scalar-model cases, normalized by their attainable optimum. These diagnostics distinguish route cost from timing cost.</figcaption></figure></section>
 
-    <section class="citation-section content-container" id="citation" aria-labelledby="citation-title"><div class="citation-heading"><div><span class="section-number">06 / Cite this work</span><h2 id="citation-title"><em>Citation.</em></h2></div><button class="copy-button" id="copy-citation"><span aria-hidden="true">⧉</span> Copy BibTeX</button></div><pre id="citation-text"><code>@misc{zheng2026beyondendpoints,
+    <section class="citation-section content-container" id="citation" aria-labelledby="citation-title"><div class="citation-heading"><div><span class="section-number">06 / Cite this work</span><h2 id="citation-title"><em>Citation.</em></h2></div><button class="copy-button" id="copy-citation"><span aria-hidden="true">⧉</span> Copy BibTeX</button></div><pre id="citation-text"><code>@inproceedings{zheng2026beyondendpoints,
   title  = {Beyond Endpoints: B\'ezier Paths for
             Vision Foundation Model Adaptation},
   author = {Chenzhi Zheng and Xi Xiao and Chih-Ting Liao
             and Qizhen Lan and Jingwen Lin and Tianyang Wang
             and Hao Xu and Xin Cao},
-  year   = {2026},
-  url    = {https://xixiaouab.github.io/Beyond-Endpoints/}
+  booktitle = {International Conference on Learning Representations},
+  year   = {2027},
+  url    = {https://xixiaouab.github.io/Beyond-Endpoints/},
+  note   = {Accepted at ICLR 2027}
 }</code></pre><p class="copy-status" id="copy-status" role="status" aria-live="polite"></p></section>
   </main>
 
