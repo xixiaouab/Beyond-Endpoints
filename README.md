@@ -30,3 +30,19 @@ Open `http://localhost:8765`. GitHub Pages serves the root of the `main` branch.
 - `assets/`: figures rendered from the paper and the current paper PDF.
 
 All reported results are taken from the paper. The analytic geometry is an exactly solvable attention model; the ViT experiments do not establish a certified guarantee between sampled path nodes.
+
+## Citation
+
+```bibtex
+@inproceedings{zheng2026beyondendpoints,
+  title  = {Beyond Endpoints: B\'ezier Paths for
+            Vision Foundation Model Adaptation},
+  author = {Chenzhi Zheng and Xi Xiao and Chih-Ting Liao
+            and Qizhen Lan and Jingwen Lin and Tianyang Wang
+            and Hao Xu and Xin Cao},
+  booktitle = {The International Conference on Learning Representations},
+  year   = {2027},
+  url    = {https://xixiaouab.github.io/Beyond-Endpoints/},
+  note   = {Accepted at ICLR 2027}
+}
+```
