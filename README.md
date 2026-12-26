@@ -2,6 +2,8 @@
 
 Project website for **Beyond Endpoints: Bézier Paths for Vision Foundation Model Adaptation**.
 
+**ICLR 2027**
+
 **[Project page](https://xixiaouab.github.io/Beyond-Endpoints/)** · **[Paper PDF](https://xixiaouab.github.io/Beyond-Endpoints/assets/paper.pdf)**
 
 Chenzhi Zheng†, Xi Xiao†✉, Chih-Ting Liao, Qizhen Lan, Jingwen Lin, Tianyang Wang, Hao Xu, Xin Cao.
